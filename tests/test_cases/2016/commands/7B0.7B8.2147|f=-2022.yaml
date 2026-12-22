@@ -21,9 +21,9 @@ test_cases:
 - expected_values:
     CT200H_LAT_G: 0
     CT200H_LNG_G: -0.02
-    CT200H_STEER_ANGLE: -1.7
+    CT200H_STEER_ANGLE: -3
     CT200H_YAW_RATE: 0
-  response: 7B807614700FF807FEF
+  response: 7B807614700FF807FE2
 - expected_values:
     CT200H_LAT_G: 0.3
     CT200H_LNG_G: 0.02
