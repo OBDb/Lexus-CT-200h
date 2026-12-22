@@ -25,11 +25,11 @@ test_cases:
     CT200H_YAW_RATE: 0
   response: 7B807614700FF807FE2
 - expected_values:
-    CT200H_LAT_G: 0.3
-    CT200H_LNG_G: 0.02
-    CT200H_STEER_ANGLE: 203.8
-    CT200H_YAW_RATE: 27
-  response: 7B80761470F019B87F6
+    CT200H_LAT_G: 0.22
+    CT200H_LNG_G: -0.06
+    CT200H_STEER_ANGLE: 486.4
+    CT200H_YAW_RATE: 44
+  response: 7B80761470BFDAC9300
 - expected_values:
     CT200H_LAT_G: -0.24
     CT200H_LNG_G: 0.12
@@ -45,12 +45,6 @@ test_cases:
 - expected_values:
     CT200H_LAT_G: -0.02
     CT200H_LNG_G: 0
-    CT200H_STEER_ANGLE: -364.5
-    CT200H_YAW_RATE: 0
-  response: 7B8076147FF008071C3
-- expected_values:
-    CT200H_LAT_G: -0.02
-    CT200H_LNG_G: 0.02
-    CT200H_STEER_ANGLE: 388.5
-    CT200H_YAW_RATE: 0
-  response: 7B8076147FF01808F2D
+    CT200H_STEER_ANGLE: -3.1
+    CT200H_YAW_RATE: -2
+  response: 7B8076147FF007E7FE1
