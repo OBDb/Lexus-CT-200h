@@ -1,0 +1,29 @@
+command_id: 7C0.7C8.2129|f=-2022
+test_cases:
+- expected_values:
+    CT200H_FLI_VOL: 4.88771
+  response: 7C803612925
+- expected_values:
+    CT200H_FLI_VOL: 6.34082
+  response: 7C803612930
+- expected_values:
+    CT200H_FLI_VOL: 6.60502
+  response: 7C803612932
+- expected_values:
+    CT200H_FLI_VOL: 6.86922
+  response: 7C803612934
+- expected_values:
+    CT200H_FLI_VOL: 7.13342
+  response: 7C803612936
+- expected_values:
+    CT200H_FLI_VOL: 7.26552
+  response: 7C803612937
+- expected_values:
+    CT200H_FLI_VOL: 7.39762
+  response: 7C803612938
+- expected_values:
+    CT200H_FLI_VOL: 7.66182
+  response: 7C80361293A
+- expected_values:
+    CT200H_FLI_VOL: 8.19022
+  response: 7C80361293E

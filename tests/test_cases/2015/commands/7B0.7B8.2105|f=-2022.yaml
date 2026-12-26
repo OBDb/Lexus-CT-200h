@@ -1,0 +1,18 @@
+command_id: 7B0.7B8.2105|f=-2022
+test_cases:
+- expected_values:
+    CT200H_DECEL: -2.21012
+    CT200H_DECEL_2: -2.49529
+  response: 7B8056105706E28
+- expected_values:
+    CT200H_DECEL: -1.92494
+    CT200H_DECEL_2: 1.63976
+  response: 7B8056105728B00
+- expected_values:
+    CT200H_DECEL: 0.35647
+    CT200H_DECEL_2: 2.21012
+  response: 7B8056105828F00
+- expected_values:
+    CT200H_DECEL: 1.212
+    CT200H_DECEL_2: -0.92682
+  response: 7B8056105887959

@@ -1,0 +1,32 @@
+command_id: 7B0.7B8.2121|f=-2022
+test_cases:
+- expected_values:
+    CT200H_VSS: 0
+  response: 7B803612100
+- expected_values:
+    CT200H_VSS: 2.7
+  response: 7B803612102
+- expected_values:
+    CT200H_VSS: 4.05
+  response: 7B803612103
+- expected_values:
+    CT200H_VSS: 6.75
+  response: 7B803612105
+- expected_values:
+    CT200H_VSS: 12.15
+  response: 7B803612109
+- expected_values:
+    CT200H_VSS: 20.25
+  response: 7B80361210F
+- expected_values:
+    CT200H_VSS: 44.55
+  response: 7B803612121
+- expected_values:
+    CT200H_VSS: 51.3
+  response: 7B803612126
+- expected_values:
+    CT200H_VSS: 58.05
+  response: 7B80361212B
+- expected_values:
+    CT200H_VSS: 62.1
+  response: 7B80361212E
