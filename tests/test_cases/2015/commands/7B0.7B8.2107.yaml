@@ -1,0 +1,23 @@
+command_id: 7B0.7B8.2107
+test_cases:
+- expected_values:
+    CT200H_WHEEL_CYLINDER_PRESSURE: 0.4902
+  response: 7B803610719
+- expected_values:
+    CT200H_WHEEL_CYLINDER_PRESSURE: 0.56863
+  response: 7B80361071D
+- expected_values:
+    CT200H_WHEEL_CYLINDER_PRESSURE: 0.60784
+  response: 7B80361071F
+- expected_values:
+    CT200H_WHEEL_CYLINDER_PRESSURE: 0.66667
+  response: 7B803610722
+- expected_values:
+    CT200H_WHEEL_CYLINDER_PRESSURE: 0.68627
+  response: 7B803610723
+- expected_values:
+    CT200H_WHEEL_CYLINDER_PRESSURE: 0.70588
+  response: 7B803610724
+- expected_values:
+    CT200H_WHEEL_CYLINDER_PRESSURE: 0.72549
+  response: 7B803610725

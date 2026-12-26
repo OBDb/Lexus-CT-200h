@@ -1,0 +1,37 @@
+command_id: 7B0.7B8.2146|f=-2022
+test_cases:
+- expected_values:
+    CT200H_ZP_DEC: 0
+    CT200H_ZP_DEC2: 0
+    CT200H_ZP_YAW: 0
+  response: |-
+    7B81009614600008080
+    7B8210F041F00000000
+- expected_values:
+    CT200H_ZP_DEC: 0
+    CT200H_ZP_DEC2: 0
+    CT200H_ZP_YAW: 0
+  response: |-
+    7B81009614600008080
+    7B82111041F00000000
+- expected_values:
+    CT200H_ZP_DEC: 0
+    CT200H_ZP_DEC2: 0
+    CT200H_ZP_YAW: 0
+  response: |-
+    7B81009614600008080
+    7B82113041F00000000
+- expected_values:
+    CT200H_ZP_DEC: 0
+    CT200H_ZP_DEC2: 0
+    CT200H_ZP_YAW: 0
+  response: |-
+    7B81009614600008080
+    7B82115041F00000000
+- expected_values:
+    CT200H_ZP_DEC: 0
+    CT200H_ZP_DEC2: 0
+    CT200H_ZP_YAW: 0
+  response: |-
+    7B81009614600008080
+    7B82118041F00000000

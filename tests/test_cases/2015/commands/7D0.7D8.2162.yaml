@@ -1,0 +1,11 @@
+command_id: 7D0.7D8.2162
+test_cases:
+- expected_values:
+    CT200H_PARKING_BRAKE: 0
+  response: 7D80461620100
+- expected_values:
+    CT200H_PARKING_BRAKE: 0
+  response: 7D8046162013C
+- expected_values:
+    CT200H_PARKING_BRAKE: 0
+  response: 7D80461621D05

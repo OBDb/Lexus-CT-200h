@@ -1,0 +1,32 @@
+command_id: 7B0.7B8.2147|f=-2022
+test_cases:
+- expected_values:
+    CT200H_LAT_G: 0
+    CT200H_LNG_G: 0
+    CT200H_STEER_ANGLE: -1.9
+    CT200H_YAW_RATE: 0
+  response: 7B80761470000807FED
+- expected_values:
+    CT200H_LAT_G: 0
+    CT200H_LNG_G: -0.02
+    CT200H_STEER_ANGLE: 207.3
+    CT200H_YAW_RATE: -6
+  response: 7B807614700FF7A8819
+- expected_values:
+    CT200H_LAT_G: 0.02
+    CT200H_LNG_G: 0.06
+    CT200H_STEER_ANGLE: 41.9
+    CT200H_YAW_RATE: 5
+  response: 7B807614701038581A3
+- expected_values:
+    CT200H_LAT_G: -0.08
+    CT200H_LNG_G: 0.06
+    CT200H_STEER_ANGLE: -55.8
+    CT200H_YAW_RATE: -7
+  response: 7B8076147FC03797DD2
+- expected_values:
+    CT200H_LAT_G: -0.02
+    CT200H_LNG_G: 0
+    CT200H_STEER_ANGLE: -0.2
+    CT200H_YAW_RATE: 0
+  response: 7B8076147FF00807FFE

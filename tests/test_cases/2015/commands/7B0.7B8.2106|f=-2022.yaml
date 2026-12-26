@@ -1,0 +1,22 @@
+command_id: 7B0.7B8.2106|f=-2022
+test_cases:
+- expected_values:
+    CT200H_YAW_1: -30
+    CT200H_YAW_2: -30
+  response: 7B806610662627727
+- expected_values:
+    CT200H_YAW_1: -7
+    CT200H_YAW_2: -7
+  response: 7B806610679798942
+- expected_values:
+    CT200H_YAW_1: 0
+    CT200H_YAW_2: 0
+  response: 7B806610680807FF1
+- expected_values:
+    CT200H_YAW_1: 0
+    CT200H_YAW_2: 0
+  response: 7B806610680808000
+- expected_values:
+    CT200H_YAW_1: 10
+    CT200H_YAW_2: 10
+  response: 7B80661068A8A830C
