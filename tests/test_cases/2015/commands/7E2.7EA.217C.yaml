@@ -12,3 +12,7 @@ test_cases:
     CT200H_MG1_CARRIER: 5000
     CT200H_MG2_CARRIER: 2500
   response: 7EA04617C6432
+- expected_values:
+    CT200H_MG1_CARRIER: 5000
+    CT200H_MG2_CARRIER: 3750
+  response: 7EA04617C644B

@@ -7,8 +7,17 @@ test_cases:
     CT200H_EGR_STEP_POSITION: 7
   response: '7E803614707'
 - expected_values:
+    CT200H_EGR_STEP_POSITION: 31
+  response: 7E80361471F
+- expected_values:
     CT200H_EGR_STEP_POSITION: 36
   response: '7E803614724'
+- expected_values:
+    CT200H_EGR_STEP_POSITION: 44
+  response: 7E80361472C
+- expected_values:
+    CT200H_EGR_STEP_POSITION: 49
+  response: '7E803614731'
 - expected_values:
     CT200H_EGR_STEP_POSITION: 53
   response: '7E803614735'

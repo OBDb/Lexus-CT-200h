@@ -4,5 +4,5 @@ test_cases:
     CT200H_ECT: 60.45
   response: 7CC036126A9
 - expected_values:
-    CT200H_ECT: 87.75
-  response: 7CC036126F7
+    CT200H_ECT: 89.85
+  response: 7CC036126FD
