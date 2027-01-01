@@ -5,7 +5,7 @@ test_cases:
   response: 7D80461620100
 - expected_values:
     CT200H_PARKING_BRAKE: 0
-  response: 7D8046162013C
+  response: 7D8046162195D
 - expected_values:
     CT200H_PARKING_BRAKE: 0
   response: 7D80461621D05

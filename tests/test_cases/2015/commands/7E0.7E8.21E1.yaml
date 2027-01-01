@@ -5,3 +5,8 @@ test_cases:
   response: |-
     7E8100A61E1000031AD
     7E82100000702000000
+- expected_values:
+    CT200H_CODES_INCLUDE: 0
+  response: |-
+    7E8100A61E1000031AF
+    7E82100000A74000000

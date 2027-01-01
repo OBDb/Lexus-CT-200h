@@ -25,5 +25,8 @@ test_cases:
     CT200H_FLI_VOL: 7.66182
   response: 7C80361293A
 - expected_values:
+    CT200H_FLI_VOL: 7.92602
+  response: 7C80361293C
+- expected_values:
     CT200H_FLI_VOL: 8.19022
   response: 7C80361293E
