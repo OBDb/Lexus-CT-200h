@@ -1,8 +1,8 @@
 command_id: 7E2.7EA.218A
 test_cases:
 - expected_values:
-    CT200H_POWER_RESOURCE_IB: -5.86
-  response: 7EA04618A7DB6
+    CT200H_POWER_RESOURCE_IB: -7.33
+  response: 7EA04618A7D23
 - expected_values:
     CT200H_POWER_RESOURCE_IB: 0
   response: 7EA04618A8000

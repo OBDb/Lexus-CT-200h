@@ -30,3 +30,9 @@ test_cases:
     CT200H_STEER_ANGLE: -0.2
     CT200H_YAW_RATE: 0
   response: 7B8076147FF00807FFE
+- expected_values:
+    CT200H_LAT_G: -0.02
+    CT200H_LNG_G: 0.02
+    CT200H_STEER_ANGLE: 0
+    CT200H_YAW_RATE: 0
+  response: 7B8076147FF01808000

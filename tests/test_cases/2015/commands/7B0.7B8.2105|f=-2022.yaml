@@ -16,3 +16,7 @@ test_cases:
     CT200H_DECEL: 1.212
     CT200H_DECEL_2: -0.92682
   response: 7B8056105887959
+- expected_values:
+    CT200H_DECEL: 1.78235
+    CT200H_DECEL_2: -0.92682
+  response: 7B80561058C7955

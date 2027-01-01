@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     CT200H_BLOWER_MOTOR_SPEED_LEVEL: 4
   response: 7CC03613C04
+- expected_values:
+    CT200H_BLOWER_MOTOR_SPEED_LEVEL: 9
+  response: 7CC03613C09

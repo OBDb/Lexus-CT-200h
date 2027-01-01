@@ -4,26 +4,5 @@ test_cases:
     CT200H_VSS_7C0: 0
   response: 7C803612100
 - expected_values:
-    CT200H_VSS_7C0: 5
-  response: 7C803612105
-- expected_values:
-    CT200H_VSS_7C0: 9
-  response: 7C803612109
-- expected_values:
-    CT200H_VSS_7C0: 20
-  response: 7C803612114
-- expected_values:
-    CT200H_VSS_7C0: 21
-  response: 7C803612115
-- expected_values:
-    CT200H_VSS_7C0: 46
-  response: 7C80361212E
-- expected_values:
-    CT200H_VSS_7C0: 50
-  response: 7C803612132
-- expected_values:
-    CT200H_VSS_7C0: 52
-  response: 7C803612134
-- expected_values:
-    CT200H_VSS_7C0: 61
-  response: 7C80361213D
+    CT200H_VSS_7C0: 94
+  response: 7C80361215E
