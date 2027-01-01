@@ -13,8 +13,8 @@ test_cases:
 - expected_values:
     CT200H_MG1_CTRL_MODE_PWM_0_1_2: 0
     CT200H_MG1_TQ_7E2: 0
-    CT200H_MG1_TQ_EXECUTION: -0.25
-  response: 7EA07616780007FFE00
+    CT200H_MG1_TQ_EXECUTION: -0.75
+  response: 7EA07616780007FFA00
 - expected_values:
     CT200H_MG1_CTRL_MODE_PWM_0_1_2: 0
     CT200H_MG1_TQ_7E2: 0

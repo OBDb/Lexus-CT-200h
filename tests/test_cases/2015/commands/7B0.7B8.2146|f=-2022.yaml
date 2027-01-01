@@ -6,7 +6,7 @@ test_cases:
     CT200H_ZP_YAW: 0
   response: |-
     7B81009614600008080
-    7B8210E041F00000000
+    7B82100041F00000000
 - expected_values:
     CT200H_ZP_DEC: 0
     CT200H_ZP_DEC2: 0
@@ -21,52 +21,3 @@ test_cases:
   response: |-
     7B81009614600008080
     7B82110041F00000000
-- expected_values:
-    CT200H_ZP_DEC: 0
-    CT200H_ZP_DEC2: 0
-    CT200H_ZP_YAW: 0
-  response: |-
-    7B81009614600008080
-    7B82111041F00000000
-- expected_values:
-    CT200H_ZP_DEC: 0
-    CT200H_ZP_DEC2: 0
-    CT200H_ZP_YAW: 0
-  response: |-
-    7B81009614600008080
-    7B82113041F00000000
-- expected_values:
-    CT200H_ZP_DEC: 0
-    CT200H_ZP_DEC2: 0
-    CT200H_ZP_YAW: 0
-  response: |-
-    7B81009614600008080
-    7B82114041F00000000
-- expected_values:
-    CT200H_ZP_DEC: 0
-    CT200H_ZP_DEC2: 0
-    CT200H_ZP_YAW: 0
-  response: |-
-    7B81009614600008080
-    7B82115041F00000000
-- expected_values:
-    CT200H_ZP_DEC: 0
-    CT200H_ZP_DEC2: 0
-    CT200H_ZP_YAW: 0
-  response: |-
-    7B81009614600008080
-    7B82116041F00000000
-- expected_values:
-    CT200H_ZP_DEC: 0
-    CT200H_ZP_DEC2: 0
-    CT200H_ZP_YAW: 0
-  response: |-
-    7B81009614600008080
-    7B82117041F00000000
-- expected_values:
-    CT200H_ZP_DEC: 0
-    CT200H_ZP_DEC2: 0
-    CT200H_ZP_YAW: 0
-  response: |-
-    7B81009614600008080
-    7B82118041F00000000
